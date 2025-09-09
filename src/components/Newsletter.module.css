@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+.newsletter_container {
+  color: white;
+  background-color: darkolivegreen;
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.newsletter_box {
+  width: 80%;
+}
+
+.news_letter_heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.newsletter_field {
+  height: 48px;
+  display: flex;
+  width: 50%;
+}
+
+.newsletter_field input {
+  flex: 1;
+  padding: 12px 16px;
+  background-color: #fff;
+  border: none;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.newsletter_field button {
+  text-align: center;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 0 5px 5px 0;
+  background: saddlebrown;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
